@@ -61,7 +61,7 @@ RUN printf "%s  /tmp/cliproxy-residual.patch\n" "$CLIPROXY_RESIDUAL_PATCH_SHA256
     && test "$(git status --porcelain | wc -l)" = 4
 # The model catalog is the reviewed one embedded in the pinned source.
 RUN printf '%s  internal/registry/models/models.json\n' \
-    'a3133d640ca23e6ed984e00670568c0478d4a06a7dce8128f208be56f973fcc6' | sha256sum -c -
+    '2ff611b57775f1d6798da54593da4c8ef249ef1bd31fdae5f0aef88c8ccd0b63' | sha256sum -c -
 
 # Security dependency floors, as ordinary module upgrades. A module upstream
 # already requires at or above its floor is left alone: go get with an older
